@@ -19,8 +19,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "gh-ops";
-              rev = "db5ed07";
-              hash = "sha256-aZEqRa428yfdYsm1eBtEUnyV+An66bApO+OL196Hmg0=";
+              rev = "4b5d023";
+              hash = "sha256-+MY1Ox3Ymg1AaWSsRE683PWQSCAtfZNmz/cc9ooZK40=";
             };
             cargoHash = "sha256-CXoAv4q6n46PdYXQNIkn8f9o9WTkBF7JZQLDskz+t+Y=";
             meta = {
