@@ -19,10 +19,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "gh-ops";
-              rev = "4b5d023";
-              hash = "sha256-+MY1Ox3Ymg1AaWSsRE683PWQSCAtfZNmz/cc9ooZK40=";
+              rev = "671a405af0f8b5eecd1c92a6854d6800fd20259c";
+              hash = "sha256-qfu9zHaBx63TYpUbEj1acgpra11qoIm130bvKnH1W+0=";
             };
-            cargoHash = "sha256-CXoAv4q6n46PdYXQNIkn8f9o9WTkBF7JZQLDskz+t+Y=";
+            cargoHash = "sha256-LPPylRdac12EKCnYzUivlGkjLuPgwuwFM2SjtkbAiUs=";
             meta = {
               description = "Fast GitHub CLI companion for multi-repo CI assessment, PR triage, and safe PR shipping";
               license = with pkgs.lib.licenses; [ mit asl20 ];
